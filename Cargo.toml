@@ -1,0 +1,11 @@
+[package]
+name = "sqlite_previewer_fm"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib"]
+
+
+[dependencies]
+rusqlite = "0.38.0"
